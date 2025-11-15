@@ -1,0 +1,51 @@
+/todo-list-app/todo-list-app/src/css/responsive.css
+
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    .task-list {
+        padding: 10px;
+    }
+
+    .task-item {
+        padding: 10px;
+        margin: 5px 0;
+    }
+
+    input[type="text"] {
+        width: 100%;
+        padding: 10px;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+    }
+}
+
+@media (min-width: 769px) {
+    body {
+        font-size: 16px;
+    }
+
+    .task-list {
+        padding: 20px;
+    }
+
+    .task-item {
+        padding: 15px;
+        margin: 10px 0;
+    }
+
+    input[type="text"] {
+        width: auto;
+        max-width: 300px;
+    }
+
+    button {
+        width: auto;
+        max-width: 100px;
+    }
+}
